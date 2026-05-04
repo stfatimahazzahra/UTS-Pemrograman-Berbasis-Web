@@ -1,0 +1,96 @@
+body {
+    font-family: Arial, Helvetica, sans-serif !important;
+    background: #fcf2ed !important;
+    color: #2c3e50 !important;
+}
+
+.planner {
+    margin: 15px 0;
+    border-bottom: 1.5px solid #e8c9b8;
+}
+
+.peach-icon {
+    padding: 5px;
+    background: #f4a57a;
+    border-radius: 50%;
+}
+
+.day-pill {
+    background: #f4d4c4;
+    color: #a0522d;
+    width: 30px;
+    height: 30px;
+}
+
+.desc .card,
+.form .card,
+.main-table .card {
+    background: #fff8f5;
+    border: 1.5px solid #e8c9b8;
+}
+
+.desc .card h5,
+.form .card h5,
+.main-table .card h5 {
+    color: #ab512e;
+}
+
+.form .btn-send {
+    background-color: #bf604b;
+    color: #fff;
+}
+
+.form .btn-send:hover {
+    border: 1.5px solid #bf604b;
+}
+
+.form span {
+    background-color: #f5d4c4;
+    color: #a0522d;
+    border: none;
+}
+
+.form input {
+    border: 1.5px solid #e8c9b8;
+}
+
+.main-table .card .card-title {
+    background: #fff8f5;
+}
+
+.table-wrap {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e8c9b8;
+}
+
+.edit,
+.hapus {
+    border: 1px solid #ab512e;
+    padding: 5px 15px;
+    border-radius: 3px;
+    text-decoration: none;
+    color: #ab512e;
+}
+
+.edit:hover,
+.hapus:hover {
+    background: #bf604b;
+    color: #fff;
+}
+
+.status-select {
+    background: #f4d4c4;
+    color: #7a4030;
+    border: 1px solid #e8c9b8;
+    border-radius: 8px;
+    font-size: 12px;
+    padding: 3px 8px;
+    cursor: pointer;
+}
+
+.status-select:focus {
+    outline: none;
+    box-shadow: none;
+    border-color: #c0604a;
+}
